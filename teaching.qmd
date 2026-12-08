@@ -6,6 +6,7 @@ editor: visual
 ![](media/TreeFarm.JPG){width="100%"}
 
 ## Guest Lectures
+Fa 2026 — Forestry 321: Forest and Natural Resource Biometry  
 Fa 2025 — Forestry 321: Forest and Natural Resource Biometry  
 Fa 2024 — Forestry 321: Forest and Natural Resource Biometry  
 Wi 2024 — Environmental Studies 410: Landscape Ecology  
